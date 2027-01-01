@@ -1,0 +1,2 @@
+Description: Posterhaven — a free, open-source design maker. Thumbnails, posters, social posts and presentations from editable templates, exported with no watermark.
+Topics: design, poster, thumbnail, templates, tauri, rust, desktop-app, graphic-design, presentation, social-media, open-source, mit
